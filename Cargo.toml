@@ -6,7 +6,7 @@ build = "src/build.rs"
 
 [dependencies]
 eframe = { version = "0.33.2", features = ["persistence"] }
-rfd = "0.16.0"
+rfd = "0.17.0"
 serde = { version = "1.0.228", features = ["derive"] }
 
 [build-dependencies]
